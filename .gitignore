@@ -1,0 +1,54 @@
+@'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.toml
+.streamlit/secrets.toml
+
+# Local vector databases
+chroma_db/
+chroma_store/
+chroma_data/
+*.sqlite3
+*.db
+
+# Uploaded documents and datasets
+data/user_uploads/
+data/uploads/
+data/pdfs/
+
+# Local logs
+*.log
+logs/
+
+# Model files
+*.pt
+*.pth
+*.gguf
+*.safetensors
+
+# Temporary and backup files
+local_rag_backup.py
+local_rag_*backup.py
+local_rag_before_*.py
+*.bak
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+'@ | Set-Content .gitignore -Encoding UTF8
